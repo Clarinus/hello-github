@@ -1,2 +1,2 @@
 # hello-github
-My first GitHub repo
+This is my first repository. I am learning GitHub step by step.
